@@ -1,0 +1,7 @@
+streamlit
+langchain-ollama
+langgraph
+httpx
+langchain-pinecone
+pinecone
+python-dotenv
